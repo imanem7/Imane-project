@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "titre": "La Maison hantée",
+        "auteur": "Shirley Jackson",
+        "categorie": "Roman",
+        "annee_publication": 1959,
+        "disponibilite": true
+    },
+    {
+        "id": 2,
+        "titre": "Le Petit Prince",
+        "auteur": "Antoine de Saint-Exupéry",
+        "categorie": "Conte",
+        "annee_publication": 1943,
+        "disponibilite": false
+    },
+    {
+        "id": 3,
+        "titre": "L'Ombre du vent",
+        "auteur": "Carlos Ruiz Zafón",
+        "categorie": "Roman",
+        "annee_publication": 2001,
+        "disponibilite": true
+    },
+    {
+        "id": 4,
+        "titre": "La Fille du train",
+        "auteur": "Paula Hawkins",
+        "categorie": "Roman",
+        "annee_publication": 2015,
+        "disponibilite": false
+    },
+    {
+        "id": 5,
+        "titre": "Atomic Habits",
+        "auteur": "James Clear",
+        "categorie": "Developpement personnel",
+        "annee_publication": 2018,
+        "disponibilite": true
+    }
+]

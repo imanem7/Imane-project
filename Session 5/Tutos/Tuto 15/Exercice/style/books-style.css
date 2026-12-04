@@ -1,0 +1,148 @@
+body {
+    margin: 50px 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.logo img {
+    height: 40px;
+    filter: invert(21%) sepia(65%) saturate(2500%) hue-rotate(237deg) brightness(75%) contrast(95%);
+}
+
+.logo h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-decoration: underline;
+    color:#3f33ac;
+}
+
+.books-filter {
+    display: flex;
+    flex-direction: column;
+    gap : 10px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0px 3px 8px #9cabc7;
+    margin: 10px 0px;
+}
+
+.books-filter h2 {
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding-bottom: 20px;
+    color: #6833ac;
+    font-size: 18px;
+    text-align: center;
+}
+
+.books-satatistics {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.books-satatistics h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.books-satatistics p {
+    margin: 8px 0px;
+}
+
+.available-books {
+    border-radius: 20px;
+    border: 2px solid #c0cce3;
+    padding: 15px;
+}
+
+.category1-books {
+    border-radius: 20px;
+    border: 2px solid #c0cce3;
+    padding: 15px;
+}
+
+.category2-books {
+    border-radius: 20px;
+    border: 2px solid #c0cce3;
+    padding: 15px;
+}
+.category3-books {
+    border-radius: 20px;
+    border: 2px solid #c0cce3;
+    padding: 15px;
+}
+
+.books-list {
+    display: flex;
+    flex-direction: column;
+    gap : 10px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0px 3px 8px #9cabc7;
+    margin: 10px 0px;
+}
+
+.books-list > p {
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 0;
+    padding-bottom: 20px;
+    color: #6833ac;
+    font-size: 18px;
+}
+
+.books-detail {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px;
+    border: 2px solid #c0cce3;
+    padding: 20px 30px;
+}
+
+.books-detail img {
+    filter: invert(35%) sepia(30%) saturate(1000%) hue-rotate(220deg);
+}
+
+.books {
+    flex:1;
+    margin-left: 20px;
+}
+
+.books p {
+    margin: 8px 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.books span {
+    color: #69646e;
+}
+
+.books-detail .disponibilite {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.books-detail .disponibilite.marron {
+    color : #6c2b06;
+    background-color: #ffe3d3;
+}
+
+.books-detail .disponibilite.vert {
+    color : #366c06;
+    background-color: #ddffe9;
+}
