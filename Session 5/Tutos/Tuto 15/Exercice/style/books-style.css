@@ -57,6 +57,8 @@ body {
 
 .books-satatistics p {
     margin: 8px 0px;
+    font-weight: bold;
+    color: #6833ac;
 }
 
 .available-books {
