@@ -1,7 +1,5 @@
 -- =====================================================
--- LIVRABLE : Création d'une base de données
--- contenant des tables relationnelles
--- Base de données : blog_n1
+-- LIVRABLE : Création d'une base de données contenant des tables relationnelles
 -- =====================================================
 
 
