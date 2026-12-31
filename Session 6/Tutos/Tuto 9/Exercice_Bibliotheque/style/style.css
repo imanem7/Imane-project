@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f2eb;
+    color: #263445;
+}
+
+header {
+    background-color: #263445;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+main {
+    width: 90%;
+    margin: 40px auto;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #263445;
+}
+
+.statistiques {
+    margin-bottom: 50px;
+}
+
+.statistiques-cartes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #687786;
+}
+
+.stat-card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #668477;
+}
+
+.livres-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.livre-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.livre-card h3 {
+    color: #263445;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.livre-card p {
+    margin-bottom: 12px;
+    color: #687786;
+}
+
+.livre-card strong {
+    color: #263445;
+}
+
+.livre-card .disponible {
+    color: #39845d;
+    font-weight: bold;
+    background-color: #e3f1e8;
+    padding: 8px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.livre-card .non-disponible {
+    color: #c34d4d;
+    font-weight: bold;
+    background-color: #fbe8e6;
+    padding: 8px;
+    border-radius: 5px;
+    text-align: center;
+}

@@ -178,8 +178,9 @@ GROUP BY id_categorie;
 
 -- 20. Afficher les catégories qui possèdent plus de deux livres.
 
-SELECT id_categorie,
-       COUNT(*) AS Nombre_livres
+SELECT 
+    id_categorie,
+    COUNT(*) AS Nombre_livres
 FROM livres
 GROUP BY id_categorie
 HAVING COUNT(*) > 2;
@@ -208,7 +209,30 @@ JOIN categories
 WHERE categories.nom_categorie = 'Informatique';
 
 
--- =====================================================
--- FIN : DERNIERE QUESTION TRAITEE (QUESTION 22)
--- =====================================================
+-- 23.	Afficher les livres disponibles avec le nom de leur catégorie.
+
+SELECT titre_livre, nom_categorie
+FROM livres
+JOIN categories 
+    ON categories.id_categorie = livres.id_categorie
+WHERE disponible = 1;
+
+-- 24.	Afficher le titre, l’auteur et le nom de la catégorie des livres publiés après 2020.
+
+SELECT titre_livre, auteur_livre, nom_categorie
+FROM livres
+JOIN categories 
+    ON categories.id_categorie = livres.id_categorie
+WHERE annee_publication > 2020;
+
+-- 25.	Afficher les catégories (nom) qui possèdent plus de deux livres.
+
+SELECT nom_categorie, COUNT(*) AS nombre_livres
+FROM livres
+JOIN categories 
+    ON categories.id_categorie = livres.id_categorie
+GROUP BY nom_categorie
+HAVING nombre_livres > 2;
+
+
 
